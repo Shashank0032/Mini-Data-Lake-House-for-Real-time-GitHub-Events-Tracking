@@ -1,0 +1,17 @@
+fastapi==0.114.1
+uvicorn==0.30.6
+pydantic==2.9.2
+numpy==2.1.2
+pandas==2.2.3
+pyarrow==17.0.0
+google-cloud-storage==2.18.2
+joblib==1.4.2
+fastapi==0.114.1
+uvicorn==0.30.6
+pydantic==2.9.2
+numpy==2.1.2
+pandas==2.2.3
+pyarrow==17.0.0
+google-cloud-storage==2.18.2
+joblib==1.4.2
+scikit-learn==1.5.2
